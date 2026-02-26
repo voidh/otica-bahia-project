@@ -1,0 +1,17 @@
+.topBar {
+  width: 100%;
+  background-color: #547ec5;
+  color: white;
+  font-size: 15px;
+}
+
+.topBarContent {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 6px 20px;
+}

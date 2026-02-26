@@ -1,0 +1,100 @@
+.menu {
+  height: 48px; /* trava altura */
+
+  width: 100%;
+  background: white;
+  border-bottom: 1px solid #eee;
+  position: relative;
+}
+
+.menuList {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  list-style: none;
+}
+
+.menuItem {
+  display: flex;
+  align-items: center; /* 🔥 alinha verticalmente */
+  gap: 8px; /* espaço entre ícone e texto */
+
+  position: relative;
+  padding: 14px 0;
+  font-size: 14px;
+  cursor: pointer;
+  color: black;
+}
+
+.menuItem:hover {
+  color: #547ec5;
+}
+
+/* 🔽 Mega Menu */
+
+.megaMenu {
+  margin: 0 auto;
+
+  width: 100%;
+  max-width: 1200px;
+  background: white;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+
+  animation: fadeDown 0.2s ease;
+  z-index: 10;
+}
+
+/* 📦 Conteúdo interno */
+
+.megaMenuContent {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 40px;
+}
+
+/* 🧱 Colunas */
+
+.column h4 {
+  font-size: 14px;
+  margin-bottom: 12px;
+  color: #547ec5;
+}
+
+.column a {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 6px;
+  text-decoration: none;
+  color: #333;
+}
+
+.column a:hover {
+  color: #547ec5;
+}
+
+/* ✨ Animação */
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.icon {
+  display: flex;
+  align-items: center; /* 🔥 centraliza vertical */
+}

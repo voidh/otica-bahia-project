@@ -1,0 +1,50 @@
+.middleBar {
+  width: 100%;
+  height: 70px;
+  background: #4474c5;
+  border-bottom: 1px solid #eee;
+}
+
+.middleBarContent {
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 70px;
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+  color: black;
+}
+
+.logoIMG {
+  max-width: 120px;
+}
+
+.search {
+  flex: 1;
+  margin: 0 20px;
+}
+
+.search input {
+  width: 100%;
+
+
+  height: 30px;
+  background-color: white;
+  padding: 8px 12px;
+  border-radius: 50px;
+  color: black;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 22px; /* controla tamanho */
+  color: #547ec5; /* controla cor */
+  cursor: pointer;
+  margin: 0 0 0 25px;
+}
